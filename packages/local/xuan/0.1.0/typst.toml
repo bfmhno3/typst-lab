@@ -1,0 +1,12 @@
+[package]
+name = "xuan"
+version = "0.1.0"
+entrypoint = "lib.typ"
+compiler = "0.15.1"
+authors = ["bfmhno3"]
+license = "MIT OR Apache-2.0"
+description = "Notes, homework, slides and CV templates for Chinese and English writing"
+
+[template]
+path = "template"
+entrypoint = "main.typ"
