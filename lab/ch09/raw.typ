@@ -12,6 +12,11 @@ fn main() {
 }
 ```
 
+// `tab-size` sets the tab width, and only takes effect as a set rule.
+#[
+  #set raw(tab-size: 8)
+  #raw("x\ty", block: true, lang: "text")
+]
 
 // Pull code from a file, then show a few lines of it.
 #let src = read("assets/projection.svg")
