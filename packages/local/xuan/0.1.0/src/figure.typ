@@ -39,6 +39,17 @@
     }
   }
 
+  // Outline entries evaluate `numbering` at the outline, not at the figure.
+  show outline.entry: it => {
+    let el = it.element
+    if el.func() == figure and el.kind in figure-kinds {
+      link(el.location(), it.indented(
+        [#el.supplement~#figure-number(el)],
+        it.inner(),
+      ))
+    } else { it }
+  }
+
   show ref: it => {
     let el = it.element
     if el != none and el.func() == figure and el.kind in figure-kinds {

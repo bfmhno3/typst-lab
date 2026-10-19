@@ -6,7 +6,7 @@
 #let sub(caption) = figure(
   kind: "subfigure",
   numbering: "(a)",
-  supplement: none,
+  supplement: [],
   image("assets/projection.svg"),
   caption: caption,
 )
@@ -22,4 +22,4 @@
   caption: [两个子图，各自编号 (a)(b)。],
 ) <fig-both>
 
-@fig-both 中的 @sub-a 与 @sub-b。
+@fig-both 中的 (@sub-a) 与 (@sub-b)：引用只给出字母，括号写在正文里。
