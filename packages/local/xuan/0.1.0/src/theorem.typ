@@ -14,7 +14,7 @@
 }
 
 /// Build an environment function `(title: none, body)`.
-#let make-env(kind-name, supplement-zh, supplement-en) = {
+#let make-env(supplement-zh, supplement-en) = {
   (title: none, body) => figure(
     kind: theorem-kind,
     supplement: context {
@@ -27,11 +27,11 @@
   )
 }
 
-#let theorem = make-env("theorem", "定理", "Theorem")
-#let lemma = make-env("lemma", "引理", "Lemma")
-#let corollary = make-env("corollary", "推论", "Corollary")
-#let definition = make-env("definition", "定义", "Definition")
-#let example = make-env("example", "例", "Example")
+#let theorem = make-env("定理", "Theorem")
+#let lemma = make-env("引理", "Lemma")
+#let corollary = make-env("推论", "Corollary")
+#let definition = make-env("定义", "Definition")
+#let example = make-env("例", "Example")
 
 /// Unnumbered proof ending with a right-aligned ∎.
 #let proof(body) = {
