@@ -1,0 +1,40 @@
+strang2023:
+  type: book
+  title: Introduction to Linear Algebra
+  author: Strang, Gilbert
+  edition: 6
+  date: 2023
+  language: en
+  publisher:
+    name: Wellesley-Cambridge Press
+    location: Wellesley, MA
+  serial-number:
+    isbn: 978-1-7331466-7-8
+
+golub2013:
+  type: book
+  title: Matrix Computations
+  author:
+    - Golub, Gene H.
+    - Van Loan, Charles F.
+  edition: 4
+  date: 2013
+  language: en
+  publisher:
+    name: Johns Hopkins University Press
+    location: Baltimore
+  serial-number:
+    isbn: 978-1-4214-0794-4
+
+tongji2014:
+  type: book
+  title: 工程数学 线性代数
+  author: 同济大学数学系
+  edition: 6
+  date: 2014
+  language: zh
+  publisher:
+    name: 高等教育出版社
+    location: 北京
+  serial-number:
+    isbn: 978-7-04-039661-4

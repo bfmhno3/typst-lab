@@ -12,6 +12,7 @@
   abstract: none,
   keywords: (),
   toc: true,
+  bibliography: none,
   paper: "a4",
   lang: "zh",
   body,
@@ -41,4 +42,8 @@
   }
   if toc { outline(title: if lang == "zh" [目录] else [Contents]) }
   body
+  if bibliography != none {
+    show std.bibliography: set heading(numbering: none)
+    bibliography
+  }
 }
