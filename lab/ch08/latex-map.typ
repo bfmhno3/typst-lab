@@ -29,8 +29,8 @@
   ("\\begin{pmatrix}..\\end{pmatrix}", "mat(1, 2; 3, 4)", $mat(1, 2; 3, 4)$),
   (
     "\\begin{cases}..\\end{cases}",
-    "cases(1 & x > 0, 0)",
-    $cases(1 & x > 0, 0)$,
+    "cases(1 quad x > 0, 0 quad x <= 0)",
+    $cases(1 quad x > 0, 0 quad x <= 0)$,
   ),
   ("a &= b \\\\ &= c", "a &= b \\ &= c", $a &= b \ &= c$),
   ("\\text{if}", "\"if\"", $"if"$),
