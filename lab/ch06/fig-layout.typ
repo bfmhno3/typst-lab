@@ -14,8 +14,8 @@
   rows: (1cm, 3cm, 1cm),
   gutter: 3pt,
   grid.cell(colspan: 3, cell(blue)[header]),
-  cell(red)[`auto`\ 2cm],
-  cell(green)[正文 `1fr`],
-  cell(red)[侧栏],
+  cell(red)[左栏 2cm],
+  cell(green)[正文 4cm],
+  cell(red)[侧栏 2cm],
   grid.cell(colspan: 3, cell(blue)[footer]),
 )
