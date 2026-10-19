@@ -1,0 +1,9 @@
+# The manifest of a toy package. Compare packages/local/xuan/0.1.0/typst.toml.
+[package]
+name = "toy"
+version = "0.1.0"
+entrypoint = "lib.typ"
+authors = ["bfmhno3"]
+license = "MIT OR Apache-2.0"
+description = "A toy package for the manifest demo"
+compiler = "0.15.1"
