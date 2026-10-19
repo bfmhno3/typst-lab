@@ -12,8 +12,6 @@ fn main() {
 }
 ```
 
-// `lang` selects the highlighter; `tab-size` sets the tab width.
-#raw("a\tb", block: true, tab-size: 8, lang: "text")
 
 // Pull code from a file, then show a few lines of it.
 #let src = read("assets/projection.svg")
