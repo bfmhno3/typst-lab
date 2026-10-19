@@ -130,5 +130,7 @@ print(x)
 
 = 小结与延伸
 
-最小二乘问题的本质是投影，SVD 把投影、秩与条件数放进同一个分解。进一步阅读可参考
+#term("lsq")问题的本质是#term("proj")，#term("svd") 把投影、#term("rank")与#term("cond")放进同一个分解。进一步阅读可参考
 国内教材 @tongji2014 中关于正交化与二次型的章节。
+
+#glossary(yaml("glossary.yaml"))

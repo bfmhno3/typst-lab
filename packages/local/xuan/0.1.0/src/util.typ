@@ -12,6 +12,8 @@
     } else if it.has("children") {
       let parts = it.children.map(plain-text)
       if parts.len() == 0 { "" } else { parts.join() }
+    } else if it.has("child") {
+      plain-text(it.child)
     } else if it.has("body") {
       plain-text(it.body)
     } else {

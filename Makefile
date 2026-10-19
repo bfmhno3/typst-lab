@@ -9,7 +9,10 @@ EXAMPLES := $(patsubst examples/%/main.typ,%,$(wildcard examples/*/main.typ))
 
 .PHONY: all examples figures test fmt fmt-check plugin install bench ci clean $(CHAPTERS)
 
-all: $(CHAPTERS) examples test
+all: examples $(CHAPTERS) test
+
+# Chapters 1 and 16 read the finished examples in their extras.
+ch01 ch16: examples
 
 # Chapter extras live in lab/<chNN>/extra.sh and are sourced by scripts/chapter.sh.
 $(CHAPTERS): %:

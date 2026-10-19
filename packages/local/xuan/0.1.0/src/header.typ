@@ -11,8 +11,7 @@
     set text(size: 0.85em)
     grid(
       columns: (1fr, 1fr),
-      align(left, chapter),
-      align(right, title),
+      align(left, chapter), align(right, title),
     )
     v(-0.5em)
     line(length: 100%, stroke: 0.4pt)
