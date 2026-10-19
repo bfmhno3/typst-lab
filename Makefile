@@ -54,11 +54,11 @@ bench:
 		hyperfine --warmup 2 \
 			--prepare 'true' \
 			--prepare 'latexmk -C -outdir=out/bench/tex lab/ch01/bench/same.tex >/dev/null 2>&1; true' \
-			'typst compile $(TFLAGS) lab/ch01/bench/same.typ out/bench/same.pdf' \
+			'typst compile --root . lab/ch01/bench/same.typ out/bench/same.pdf' \
 			'latexmk -xelatex -interaction=nonstopmode -outdir=out/bench/tex lab/ch01/bench/same.tex >/dev/null'; \
 	else \
 		echo "skip: xelatex not found"; \
-		hyperfine --warmup 2 'typst compile $(TFLAGS) lab/ch01/bench/same.typ out/bench/same.pdf'; \
+		hyperfine --warmup 2 'typst compile --root . lab/ch01/bench/same.typ out/bench/same.pdf'; \
 	fi
 
 ci: fmt-check all

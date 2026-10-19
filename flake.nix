@@ -29,9 +29,12 @@
             poppler-utils
             gnumake
             jq
+            maple-mono.NF-CN
           ];
           shellHook = ''
-            export TYPST_FONT_PATHS="${pkgs.noto-fonts-cjk-serif}/share/fonts:${pkgs.noto-fonts-cjk-sans}/share/fonts"
+            export TYPST_FONT_PATHS="${pkgs.noto-fonts-cjk-serif}/share/fonts:${pkgs.noto-fonts-cjk-sans}/share/fonts:${pkgs.maple-mono.NF-CN}/share/fonts"
+            export OSFONTDIR="${pkgs.maple-mono.NF-CN}/share/fonts"
+            unset SOURCE_DATE_EPOCH
             export TYPST_PACKAGE_PATH="$PWD/packages"
             echo "typst-lab dev shell: $(typst --version), $(typstyle --version | sed -n "s/^Version: *//p"), $(rustc --version)"
           '';
