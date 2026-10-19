@@ -58,6 +58,7 @@
 }
 
 #let cv(data, lang: "zh") = {
+  assert(lang in ("zh", "en"), message: "xuan: cv lang must be zh or en")
   let t(field) = tr(field, lang)
   let zh = lang == "zh"
   set document(title: t(data.name) + " CV", author: t(data.name))
