@@ -20,7 +20,7 @@
 )
 
 #v(1em)
-// A quadratic Bezier with relative coordinates.
+// A quadratic Bezier; `relative: false` makes the control point absolute.
 #curve(
   stroke: 2pt + blue,
   curve.move((0pt, 30pt)),

@@ -3,8 +3,17 @@
 #import "page.typ": title-block
 
 /// Content shown from step `from` on; before that it is hidden, so the
-/// layout does not jump.
-#let uncover(k, from: 1, body) = if k >= from { body } else { hide(body) }
+/// layout does not jump. `hide` leaves list markers and enum numbers drawn,
+/// so they are blanked inside the hidden copy.
+#let uncover(k, from: 1, body) = {
+  if k >= from { body } else {
+    hide({
+      set list(marker: [])
+      set enum(numbering: _ => [])
+      body
+    })
+  }
+}
 
 /// Content present only at the listed step(s).
 #let only(k, at: (1,), body) = {
@@ -31,16 +40,16 @@
   let n = counter("xuan-slide").get().first()
   let total = counter("xuan-slide").final().first()
   let accent = rgb("#1f4e9c")
-  layout(size => stack(
+  stack(
     spacing: 4pt,
-    block(width: size.width, height: 2pt, fill: luma(225), rect(
-      width: size.width * n / calc.max(total, 1),
+    block(width: 100%, height: 2pt, fill: luma(225), rect(
+      width: 100% * n / calc.max(total, 1),
       height: 2pt,
       fill: accent,
       stroke: none,
     )),
     align(right, text(size: 0.6em, fill: luma(110))[#n / #total]),
-  ))
+  )
 }
 
 /// The whole deck. Level-1 headings become section-divider slides.

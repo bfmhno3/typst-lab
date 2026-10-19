@@ -7,7 +7,7 @@
 ]
 // Dots, with `spacing` between cells.
 #let dots = tiling(size: (10pt, 10pt), spacing: (4pt, 4pt))[
-  #place(center + horizon, circle(radius: 2pt, fill: blue))
+  #align(center + horizon, circle(radius: 2pt, fill: blue))
 ]
 // Tilings take a relative frame: `parent` makes them align across shapes.
 #let grid-cell = tiling(size: (12pt, 12pt), relative: "parent")[
