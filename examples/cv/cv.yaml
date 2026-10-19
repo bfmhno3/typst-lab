@@ -1,0 +1,54 @@
+# Every human-readable field is a string or {zh:, en:}.
+# Strings are evaluated as Typst markup.
+name: { zh: 张三, en: Zhang San }
+email: zhangsan@example.com
+phone: "+86 138 0000 0000"
+github: github.com/example
+site: example.com/zhangsan
+education:
+  - school: { zh: 示例大学, en: Example University }
+    degree: { zh: 计算机科学与技术 本科, en: "B.Eng. in Computer Science" }
+    start: "2021-09"
+    end: "2025-06"
+    detail:
+      zh: "GPA 3.8/4.0，专业排名前 5%，主修课程：线性代数、算法、操作系统。"
+      en: "GPA 3.8/4.0, top 5% of the program. Courses: linear algebra, algorithms, operating systems."
+  - school: { zh: 示例研究院, en: Example Institute }
+    degree: { zh: 软件工程 硕士, en: "M.Sc. in Software Engineering" }
+    start: "2025-09"
+    end: present
+    detail:
+      zh: "研究方向：#emph[程序分析]与排版系统。"
+      en: "Focus: #emph[program analysis] and typesetting systems."
+experience:
+  - org: { zh: 示例科技有限公司, en: Example Tech Ltd. }
+    role: { zh: 后端开发实习生, en: Backend Intern }
+    start: "2024-07"
+    end: "2024-10"
+    bullets:
+      - zh: "用 Rust 重写日志解析服务，吞吐提升 *3 倍*。"
+        en: "Rewrote the log parser in Rust, *3x* throughput."
+      - zh: "为内部文档系统接入 Typst，批量生成 PDF 报告。"
+        en: "Integrated Typst into the internal docs system for batch PDF reports."
+projects:
+  - name: typst-lab
+    role: { zh: 作者, en: Author }
+    start: "2026-01"
+    end: present
+    bullets:
+      - zh: "开源 Typst 模板与教程仓库，见 #link(\"https://github.com/example/typst-lab\")[GitHub]。"
+        en: "Open-source Typst templates and tutorial, see #link(\"https://github.com/example/typst-lab\")[GitHub]."
+  - name: { zh: 卡尔曼滤波实验, en: Kalman Filter Lab }
+    role: { zh: 课程项目, en: Course project }
+    start: "2023-03"
+    end: "2023-06"
+    bullets:
+      - zh: "实现标量与向量卡尔曼滤波，并与 $x_k = F x_(k-1)$ 的模型对照。"
+        en: "Implemented scalar and vector Kalman filters against $x_k = F x_(k-1)$."
+skills:
+  - label: { zh: 编程语言, en: Languages }
+    items: "Rust, Python, Typst, C++"
+  - label: { zh: 工具, en: Tools }
+    items: "Git, Nix, Linux, LaTeX"
+  - label: { zh: 语言, en: Spoken }
+    items: { zh: "中文（母语），英语（CET-6）", en: "Chinese (native), English (fluent)" }

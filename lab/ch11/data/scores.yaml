@@ -1,0 +1,4 @@
+course: 线性代数
+students:
+  - { name: 张三, score: 92 }
+  - { name: 李四, score: 85 }
