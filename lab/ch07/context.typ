@@ -14,7 +14,7 @@
 // `context` also gives access to `measure` and `layout`.
 #context {
   let w = measure([中文abc]).width
-  [这行文字宽 #w.pt() pt。]
+  [这行文字宽 #calc.round(w.pt(), digits: 1) pt。]
 }
 
 #pagebreak()

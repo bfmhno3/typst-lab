@@ -13,6 +13,7 @@
 = 第一节
 #note[第一条]
 #note[第二条]
+#metadata(none) <end-of-one>
 
 = 第二节
 // `update` sets the value; functions can compute the next one.
@@ -29,7 +30,6 @@
   笔记总数 #notes.final().first()。
   第一节结束时 heading 计数为 #counter(heading).at(<end-of-one>)。
 ]
-#metadata(none) <end-of-one>
 
 // 0.15: `display(at:)` formats the value at a given location.
 #context counter(heading).display("1.1", at: <end-of-one>)
